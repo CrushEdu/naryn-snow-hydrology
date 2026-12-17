@@ -1,0 +1,6 @@
+__pycache__/
+*.nc
+*.tif
+*.npy
+.netrc
+_netrc
